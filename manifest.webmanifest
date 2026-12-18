@@ -1,14 +1,14 @@
 {
-  "name": "아빠랑 놀이터",
-  "short_name": "아빠랑 놀이터",
-  "description": "아빠랑 같이 하는 대결과 자동차 경주",
+  "name": "Daddy & Me Playground",
+  "short_name": "Daddy & Me",
+  "description": "Fight, race and spell with Daddy (아빠랑 놀이터)",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "any",
   "background_color": "#1b2038",
   "theme_color": "#1b2038",
-  "lang": "ko",
+  "lang": "en",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
