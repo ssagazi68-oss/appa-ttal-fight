@@ -1,7 +1,7 @@
 {
-  "name": "Daddy & Me Playground",
-  "short_name": "Daddy & Me",
-  "description": "Fight, race and spell with Daddy (아빠랑 놀이터)",
+  "name": "니니의 상상놀이터",
+  "short_name": "니니 놀이터",
+  "description": "Fight, race and spell with Daddy (Nini's Imagination Playground)",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
